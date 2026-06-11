@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\bin\Debug\net10.0\readonly_const.exe
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\bin\Debug\net10.0\readonly_const.deps.json
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\bin\Debug\net10.0\readonly_const.runtimeconfig.json
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\bin\Debug\net10.0\readonly_const.dll
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\bin\Debug\net10.0\readonly_const.pdb
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.AssemblyInfo.cs
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.dll
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\refint\readonly_const.dll
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.pdb
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\readonly_const.genruntimeconfig.cache
+C:\Users\USER\Desktop\c++\readonly_const\readonly_const\obj\Debug\net10.0\ref\readonly_const.dll
